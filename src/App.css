@@ -1,0 +1,125 @@
+.layout {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.content {
+  padding: 20px;
+  background: #f0f2f5;
+  overflow-x: auto;
+}
+
+.footer {
+  text-align: center;
+}
+
+/* Klondike Board */
+.klondike-board {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-area {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stock-waste {
+  display: flex;
+  gap: 10px;
+}
+
+.foundations {
+  display: flex;
+  gap: 10px;
+}
+
+.tableau {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.tableau-pile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+  min-height: 140px;
+}
+
+/* Spider Board */
+.spider-board {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.spider-board .top-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.spider-board .stock {
+  min-width: 100px;
+  min-height: 140px;
+}
+
+.spider-board .foundations {
+  display: flex;
+  gap: 10px;
+}
+
+.spider-board .tableau {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.win-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 20px 40px;
+  border-radius: 10px;
+  font-size: 32px;
+  z-index: 1000;
+}
+
+.card {
+  border-radius: 8px;
+}
+
+/* Adjust card overlapping in tableau */
+.tableau-pile .card {
+  margin-bottom: -80px;
+}
+
+.tableau-pile .card:last-child {
+  margin-bottom: 0;
+}
+
+.spider-board .tableau-pile .card {
+  margin-bottom: -90px;
+}
+
+.spider-board .tableau-pile .card:last-child {
+  margin-bottom: 0;
+}
